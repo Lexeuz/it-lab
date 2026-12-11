@@ -36,9 +36,7 @@ Weekly notes are in [`/diario`](./diario). Every issue I hit is written up like 
 
 ## Certification path
 
-- [ ] SC-900: Microsoft Security, Compliance, and Identity Fundamentals
-- [ ] MD-102: Microsoft 365 Endpoint Administrator
-- [ ] SC-300: Microsoft Identity and Access Administrator
+- [ ] SC-300: Microsoft Identity and Access Administrator (exam planned for 12 March 2027)
 
 ## Security note
 
